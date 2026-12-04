@@ -1,6 +1,6 @@
 "use strict";
 const RegionalData={
-  "version": "0.4.0-beta",
+  "version": "0.4.1-beta",
   "status": "unreviewed",
   "refs": {
     "asra": [
@@ -90,6 +90,50 @@ const RegionalData={
     "interscalene2024": [
       "Interscalene IV versus perineural dexamethasone systematic review, 2024",
       "https://pubmed.ncbi.nlm.nih.gov/38782616/"
+    ],
+    "dexEpiLabel": [
+      "Precedex US prescribing information, May 2026 (IV only)",
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=548a88c0-afda-427e-75ac-5af0cfa2224c"
+    ],
+    "dexEpiMeta": [
+      "Epidural dexmedetomidine systematic review (12 RCTs), 2017",
+      "https://pubmed.ncbi.nlm.nih.gov/27812971/"
+    ],
+    "dexEpiFent": [
+      "Epidural dexmedetomidine versus fentanyl (9 RCTs, 672 patients), 2021",
+      "https://pubmed.ncbi.nlm.nih.gov/33078536/"
+    ],
+    "dexEpiBolus": [
+      "Adult postoperative spine surgery epidural RCT, 2013",
+      "https://pubmed.ncbi.nlm.nih.gov/24163451/"
+    ],
+    "dexEpiInfusion": [
+      "Continuous postoperative epidural infusion RCT, 2024",
+      "https://pubmed.ncbi.nlm.nih.gov/39391652/"
+    ],
+    "dexEpiLaborMeta": [
+      "Labor epidural systematic review (8 RCTs, 846 parturients), 2024",
+      "https://pubmed.ncbi.nlm.nih.gov/37855310/"
+    ],
+    "dexEpiLaborDose": [
+      "Labor epidural dose-response RCT, 2022",
+      "https://pubmed.ncbi.nlm.nih.gov/35281318/"
+    ],
+    "dexEpiDpe": [
+      "Dural puncture epidural dose-response study, 2026",
+      "https://pubmed.ncbi.nlm.nih.gov/41884467/"
+    ],
+    "dexEpiNeuro": [
+      "Rabbit epidural neurotoxicity study, 2008",
+      "https://pubmed.ncbi.nlm.nih.gov/18088445/"
+    ],
+    "dexEpiReview": [
+      "Neuraxial drug administration review, 2022",
+      "https://doi.org/10.1007/s40263-022-00936-y"
+    ],
+    "dexEpiRecent": [
+      "Labor epidural narrative review, 2026",
+      "https://pubmed.ncbi.nlm.nih.gov/41892860/"
     ]
   },
   "drugs": {
@@ -485,7 +529,8 @@ const RegionalData={
     "For topical anesthetics verify whether the product is weight/weight, weight/volume, metered spray or patch; derive dose from verified delivered mass rather than assuming a percentage is mg/mL.",
     "Confirm 13.3 mg/mL liposomal strength rather than rounded 1.3% product designation; do not substitute conventional bupivacaine.",
     "Verify maximum-first planner against exact product, route, age, dosing weight and procedure. Confirm actual cartridge size, 200/40 mcg appointment references and articaine product limits, conservative additive fraction and shared dental mass policies, and separate ledger accounting.",
-    "Verify adjunct studied range, units, stock concentration, route approval, monitoring, explicit transfer to ledger and duplicate vasoconstrictor prevention. Complete additional pediatric, epidural, perineural, fascial-plane and infiltration rules."
+    "Verify adjunct studied range, units, stock concentration, route approval, monitoring, explicit transfer to ledger and duplicate vasoconstrictor prevention. Complete additional pediatric, epidural, perineural, fascial-plane and infiltration rules.",
+    "Independently validate epidural dexmedetomidine by population and indication; review off-label consent, exact product and sterile compatibility, hemodynamic/respiratory monitoring, cumulative exposure and unresolved neuraxial neurotoxicity. No clinical max or automated epidural regimen is approved."
   ],
   "evidence": [
     {
@@ -546,6 +591,36 @@ const RegionalData={
         "last",
         "asra"
       ]
+    },
+    {
+      "title": "Epidural dexmedetomidine (Precedex) — adult surgical research",
+      "body": "Epidural-only meta-analyses suggest earlier sensory block, prolonged analgesia, less rescue medication and greater sedation, with lower heart rate. A surgical bolus study used 1 mcg/kg; a separate 2024 postoperative infusion trial compared 0.5 and 1 mcg/kg per 24 hours, not per hour. The latter found better pain relief at the higher dose with more hypotension and bradycardia events. These are separate research regimens, not validated limits or dose defaults.",
+      "sources": [
+        "dexEpiMeta",
+        "dexEpiFent",
+        "dexEpiBolus",
+        "dexEpiInfusion"
+      ]
+    },
+    {
+      "title": "Epidural dexmedetomidine — labor research",
+      "body": "A 2024 meta-analysis of 846 parturients found lower early pain scores but more maternal bradycardia. A 2022 dose-response study with 0.075% ropivacaine estimated an ED95 of 0.357 mcg/mL. A 2026 dural puncture epidural study identified 0.3 mcg/mL as a study-specific balance. Concentration is not a total dose or safety ceiling; labor findings do not establish post-cesarean or pediatric dosing.",
+      "sources": [
+        "dexEpiLaborMeta",
+        "dexEpiLaborDose",
+        "dexEpiDpe",
+        "dexEpiRecent"
+      ]
+    },
+    {
+      "title": "Epidural dexmedetomidine — safety and formulation",
+      "body": "Off-label neuraxial route: US Precedex labeling is IV only. No validated epidural maximum, standard repeat dose or infusion ceiling. Bradycardia, hypotension, sedation and possible additive effects with other alpha-2 agonists, anesthetics and opioids. Long-term human neuraxial safety is unresolved; a rabbit epidural study reported white-matter demyelination. Preservative-free status alone does not establish neuraxial suitability or admixture compatibility. Exact formulation, sterility, consent, pharmacy and institutional review, ECG/BP/oxygenation/ventilation monitoring and rescue capability are required before any clinical protocol consideration. Simulation only.",
+      "sources": [
+        "dexEpiLabel",
+        "dexEpiNeuro",
+        "dexEpiReview",
+        "dexEpiRecent"
+      ]
     }
   ],
   "adjuncts": [
@@ -563,6 +638,69 @@ const RegionalData={
     "Magnesium",
     "Nalbuphine",
     "Ketamine"
-  ]
+  ],
+  "epiduralDexResearch": {
+    "adult": [
+      {
+        "title": "Single epidural bolus · adult surgical study",
+        "value": "1 mcg/kg",
+        "detail": "A 60-participant spine surgery trial compared dexmedetomidine with clonidine in epidural ropivacaine. Earlier onset and longer analgesia were reported. This was a study dose, not an established ceiling or repeat-dose schedule.",
+        "sources": [
+          "dexEpiBolus"
+        ]
+      },
+      {
+        "title": "Continuous postoperative epidural infusion",
+        "value": "0.5 vs 1 mcg/kg per 24 hours",
+        "detail": "A 72-participant lower-limb surgery study compared these two total daily amounts with 0.1% ropivacaine over 48 hours. The higher group had better analgesia but more hypotension and two bradycardia events. These are daily amounts, NOT mcg/kg/hour. No validated maximum.",
+        "sources": [
+          "dexEpiInfusion"
+        ]
+      },
+      {
+        "title": "Comparative effectiveness",
+        "value": "About 99 min longer to rescue analgesia",
+        "detail": "A meta-analysis of nine trials (672 patients) comparing epidural dexmedetomidine with fentanyl in ropivacaine found longer time to rescue analgesia (mean difference 99.13 min, 95% CI 82.89–115.37). Earlier sensory block and less nausea/vomiting and shivering were reported.",
+        "sources": [
+          "dexEpiFent",
+          "dexEpiMeta"
+        ]
+      }
+    ],
+    "labor": [
+      {
+        "title": "Labor epidural dose-response study",
+        "value": "0.1–0.5 mcg/mL studied",
+        "detail": "In 120 term parturients with 0.075% ropivacaine, estimated ED95 was 0.357 mcg/mL (95% CI 0.287–0.493). This is an efficacy estimate under that study's conditions, not a maximum or dose recommendation.",
+        "sources": [
+          "dexEpiLaborDose"
+        ]
+      },
+      {
+        "title": "Dural puncture epidural labor study (2026)",
+        "value": "0.3 mcg/mL",
+        "detail": "The study authors identified this concentration as a balance of local-anesthetic sparing and sedation; higher concentrations did not show additional significant sparing. Do not extrapolate to intrathecal, post-cesarean, adult surgical or pediatric dosing.",
+        "sources": [
+          "dexEpiDpe"
+        ]
+      },
+      {
+        "title": "Labor systematic review",
+        "value": "8 RCTs · 846 parturients",
+        "detail": "Early labor pain scores and pruritus were lower, but maternal bradycardia increased. No significant differences in the other pooled outcomes, including short-term neonatal outcomes; studies cannot exclude rare or delayed harms.",
+        "sources": [
+          "dexEpiLaborMeta",
+          "dexEpiRecent"
+        ]
+      }
+    ],
+    "warning": "Off-label neuraxial route: US Precedex labeling is IV only. No validated epidural maximum, standard repeat dose or infusion ceiling. Bradycardia, hypotension, sedation and possible additive effects with other alpha-2 agonists, anesthetics and opioids. Long-term human neuraxial safety is unresolved; a rabbit epidural study reported white-matter demyelination. Preservative-free status alone does not establish neuraxial suitability or admixture compatibility. Exact formulation, sterility, consent, pharmacy and institutional review, ECG/BP/oxygenation/ventilation monitoring and rescue capability are required before any clinical protocol consideration. Simulation only.",
+    "warningSources": [
+      "dexEpiLabel",
+      "dexEpiNeuro",
+      "dexEpiReview",
+      "dexEpiRecent"
+    ]
+  }
 };
 if(typeof module!=="undefined")module.exports=RegionalData;
