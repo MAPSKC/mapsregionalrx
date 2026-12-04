@@ -1,6 +1,6 @@
 # MAPS RegionalRx — public beta
 
-Version 0.2.0. Standalone research prototype for synthetic testing and professional feedback only. **Not for patient care or medication dosing.** No patient identifiers, credentials, backend service or MAPS Hub integration are included. Only theme preference is saved locally. The MAPS logo links to the main Hub.
+Version 0.3.0. Standalone research prototype for synthetic testing and professional feedback only. **Not for patient care or medication dosing.** No patient identifiers, credentials, backend service or MAPS Hub integration are included. Only theme preference is saved locally. The MAPS logo links to the main Hub.
 
 Open index.html or serve the repository root with a static web server. Run `node test.js` for engine tests. Use fictional scenarios only. Evidence and Verification tabs list candidate references and open clinical requirements. Unsupported route and population calculations are withheld. No safe remaining dose is calculated.
 
@@ -10,3 +10,6 @@ GitHub Pages: Settings → Pages → Deploy from a branch → main → / (root).
 
 ## v0.2.0
 Native-style responsive dashboard and persistent emergency navigation. In-app LAST simulation includes recognition, initial response checklist, timer, 20% lipid emulsion reference math, manual delivered volume tracking, modified resuscitation, observation guidance and original ASRA graphic. Original graphic requires internet; native reference and calculation code are bundled. Not a validated clinical aid. ASRA review expected early 2027. Run `node test.js` and `node last-test.js`. Real-browser/device validation and independent clinical review are still required. ASRA source depicts over/under 70 kg without equality; simulation uses fixed dosing at exactly 70 kg and flags this design choice. No unverified seizure-drug or bicarbonate dosing defaults.
+
+## v0.3.0
+Ten two-column dashboard tiles in the approved monochrome/blue iOS style, with genuine MAPS header logo. Calculator, dental, neuraxial and regional tiles open a route-focused view of the shared case; existing entered administrations are not removed when switching tiles. Dilution and infusion open separate views. Compatibility and log screens show current entries. LAST opens an in-app ASRA reference and calculator, original official graphic and separate AHA 2025 section 21.9 summary. The graphic still requires internet; native content is bundled. No clinical approval, full compatibility database or device-browser verification claimed. The displayed clinical-tools heading avoids implying that v1.0 is released.
