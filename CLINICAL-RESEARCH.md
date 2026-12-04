@@ -32,3 +32,8 @@ This is a research ledger, not an order set. No clinical rule has been approved.
 
 ## Technical review
 - All verification bullets are reproduced in the app's Verification tab. Actual browser/OS testing, clinical trial hosting, offline reload, clinical approvals and publication remain open.
+
+## v0.2.0 LAST simulation research
+- [ASRA official checklist and permissions](https://asra.com/the-asra-family/special-interest-groups/cancer-pain-and-supportive-care-sig/cancer-pain-sig-article/guidelines/2020/11/01/checklist-for-treatment-of-local-anesthetic-systemic-toxicity): 2020 graphic allows free educational and clinical reproduction without editing or removing copyright. Commercial use requires permission. ASRA expects a new version in early 2027. Graphic is shown intact from ASRA's site; native summary is independently authored.
+- [AHA 2025 special circumstances, section 21.9](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation): recommends lipid emulsion for life-threatening LAST and benzodiazepines for seizures; sodium bicarbonate reasonable for life-threatening wide-complex tachycardia and extracorporeal support reasonable for refractory cardiogenic shock. Evidence for optimal lipid dosing remains limited.
+- Validate 70 kg boundary (trial uses fixed branch), dosing weight, 20% lipid strength, initial and escalated rates, maximum cumulative volume, manual tracking, emergency timer, pediatric and adult rescue medication doses, observation and local transfer protocol before clinical use. No automated medication administration or care decisions.

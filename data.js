@@ -1,6 +1,6 @@
 "use strict";
 const RegionalData={
-  "version": "0.1.1-trial",
+  "version": "0.2.0-beta",
   "status": "unreviewed",
   "refs": {
     "asra": [
@@ -479,7 +479,7 @@ const RegionalData={
     "Verify liposomal bupivacaine labeled block sites, age groups, mixing ratio, timing and 96-hour restrictions; conventional and liposomal bupivacaine count as the same active ingredient but remain distinct formulations.",
     "Verify adjunct-specific dosing for perineural, intrathecal, epidural, caudal, infiltration and IV routes; include preservative status, off-label status, neurotoxicity, sedation, hemodynamics and neuraxial opioid monitoring.",
     "Verify physical and chemical compatibility for each exact concentration, pH, manufacturer and admixture; absence of a warning is not proof of compatibility.",
-    "Verify ASRA LAST checklist currency and reuse permission; do not enable lipid rescue calculator until independently reviewed.",
+    "Verify native LAST simulation against official ASRA 2020 and AHA 2025; approve dosing-weight and 70 kg boundary policy, cumulative accounting and all rescue medications. Check ASRA update expected early 2027; review reproduction terms before commercial use.",
     "Test actual iPhone Safari, Android Chrome, iPad Safari, macOS Safari/Chrome, Windows Edge/Chrome, keyboard accessibility, 320 px width, landscape, dark/light, print and logo navigation.",
     "Clinical sign-off, browser tests, separate integration testing and explicit approval are required before clinical release.",
     "For topical anesthetics verify whether the product is weight/weight, weight/volume, metered spray or patch; derive dose from verified delivered mass rather than assuming a percentage is mg/mL.",
