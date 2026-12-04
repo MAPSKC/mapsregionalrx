@@ -1,6 +1,6 @@
 "use strict";
 const RegionalData={
-  "version": "0.3.0-beta",
+  "version": "0.4.0-beta",
   "status": "unreviewed",
   "refs": {
     "asra": [
@@ -483,7 +483,9 @@ const RegionalData={
     "Test actual iPhone Safari, Android Chrome, iPad Safari, macOS Safari/Chrome, Windows Edge/Chrome, keyboard accessibility, 320 px width, landscape, dark/light, print and logo navigation.",
     "Clinical sign-off, browser tests, separate integration testing and explicit approval are required before clinical release.",
     "For topical anesthetics verify whether the product is weight/weight, weight/volume, metered spray or patch; derive dose from verified delivered mass rather than assuming a percentage is mg/mL.",
-    "Confirm 13.3 mg/mL liposomal strength rather than rounded 1.3% product designation; do not substitute conventional bupivacaine."
+    "Confirm 13.3 mg/mL liposomal strength rather than rounded 1.3% product designation; do not substitute conventional bupivacaine.",
+    "Verify maximum-first planner against exact product, route, age, dosing weight and procedure. Confirm actual cartridge size, 200/40 mcg appointment references and articaine product limits, conservative additive fraction and shared dental mass policies, and separate ledger accounting.",
+    "Verify adjunct studied range, units, stock concentration, route approval, monitoring, explicit transfer to ledger and duplicate vasoconstrictor prevention. Complete additional pediatric, epidural, perineural, fascial-plane and infiltration rules."
   ],
   "evidence": [
     {

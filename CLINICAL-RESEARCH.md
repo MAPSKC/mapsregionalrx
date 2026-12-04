@@ -41,3 +41,7 @@ This is a research ledger, not an order set. No clinical rule has been approved.
 ## v0.3.0 verification
 - Confirm all ten dashboard targets; route switching preserves existing entries, empty planned row can be repurposed, and four distinct active ingredients remain enforced. Check the live compatibility and administration summaries against current entries.
 - Rechecked ASRA original checklist ©2020 v1.1 and AHA 2025 §21.9 (https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation). ASRA values retained; AHA recommendation classes are separately summarized. AHA notes evidence limitations for ideal lipid dosing. Official graphic is unedited, remotely loaded and not guaranteed offline. Clinical review, including drug-dose and monitoring scope, remains required.
+
+## v0.4.0 Maximum-first and adjunct workflow
+- Articaine label specifies 7 mg/kg and 1.7 mcg/kg epi. Comparative 500 mg cap applies in the conservative combination trial. Dental bupivacaine label 90 mg per healthy adult sitting. Dental appointment references 200/40 mcg are distinct from drug-specific restrictions. Exact stocked product must be confirmed. Sources beside results.
+- Studied adjunct ranges are indication-specific, not safe maxima; adult brachial plexus dexmedetomidine and dexamethasone, intrathecal literature and product-label morphine, and post-cesarean references are identified separately. Off-label use and monitoring restrictions displayed. Unsupported routes remain manual arithmetic only.
